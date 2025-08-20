@@ -1,0 +1,11 @@
+Age,Department,Education,Gender,YearsAtCompany,Attrition
+25,Sales,Bachelors,Male,1,1
+30,HR,Masters,Female,3,0
+45,IT,PhD,Male,10,0
+35,Finance,Bachelors,Female,6,0
+50,IT,Masters,Male,15,1
+29,Sales,Bachelors,Female,2,1
+41,HR,PhD,Male,8,0
+39,Finance,Masters,Female,5,0
+28,IT,Bachelors,Male,4,1
+33,Sales,PhD,Female,7,0
